@@ -1,0 +1,251 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8fc;
+}
+
+h1 {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding:25px;
+}
+nav {
+    background-color:#123456;
+    padding:15px;
+    text-align:center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 18px;
+}
+
+.hero {
+    text-align: center;
+    padding: 150px 20px;
+    background-image: linear-gradient(
+        rgba(0,0,0,0.4),
+        rgba(0,0,0,0.4)
+    ), url("images/travel.jpg");
+    background-size:cover;
+    background-position: center;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: white;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+.hero button {
+    background-color:#123456;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.destination {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.destination h2 {
+    font-size: 35px;
+    color:#123456
+    margin-bottom: 15px;
+}
+
+.destination >p { 
+    color: #666;
+    margin-bottom: 35px;
+}
+
+
+.destination-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap:25px;
+}
+
++
+.destination-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 250px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+}
+
+
+.destination-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.destination-card h3 {
+    color:#123456;
+    margin: 15px 0 8px;
+}
+
+.destination-card p {
+    color: #666;
+    padding: 0 12px 20px;
+}
+
+.destination-card button {
+    background-color:#123456;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.destination-card button:hover {
+    background-color: #e67e22;
+}
+
+.Package-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 60px 30px;
+}
+
+.Package-card{
+    width: 280px;
+    bAckground-color: white;
+    border-radius: 10px;
+    OVERFLOW: hidden;
+    Box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+.package-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.packages > p {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.package-card {
+    padding-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+.package-card:hover {
+    transform: translateY(-8px);
+}
+
+.package-card h3 {
+    color: #123456;
+    margin: 15px 0 10px;
+}
+
+.package-card p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.package-card h4 {
+    color: #e67e22;
+    margin-bottom: 15px;
+}
+
+.package-card button {
+    background-color: #123456;
+    color: white;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.package-card button:hover {
+    background-color: #e67e22;
+}
+
+.contact {
+    padding: 60px 30px;
+    text-align: center;
+    background-color: #f5f8fc;
+}
+
+.contact h2 {
+    font-size: 35px;
+    color: #123456;
+    margin-bottom: 15px;
+}
+
+.contact > p {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.contact-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact select,
+.contact-form textarea {
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+}
+
+.contact textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-button {
+    background-color: #123456;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-button:hover {
+    background-color: #e67e22;
+}
